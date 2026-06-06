@@ -1,4 +1,4 @@
-requires 'perl', '>= 5.020';
+requires 'perl', '>= 5.022';
 requires 'Dist::Zilla';
 requires 'namespace::autoclean';
 
