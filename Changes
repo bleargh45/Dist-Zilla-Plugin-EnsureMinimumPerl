@@ -2,6 +2,8 @@ Revision history for Perl extension Dist::Zilla::Plugin::EnsureMinimumPerl
 
 {{$NEXT}}
     - Bump minimum Perl version to v5.22 (matching upstream DZil minimum)
+    - CI now calls the shared "dzil-ci.yml" workflow from dzil-github-actions,
+      instead of carrying its own copy.
 
 0.02      2021-06-21 10:20:29-07:00 America/Vancouver
     - Bump minimum Perl version to v5.20 (matching upstream DZil minimum)
